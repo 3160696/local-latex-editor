@@ -1,0 +1,14 @@
+node_modules/
+dist/
+tmp/
+*.log
+.env
+.env.*
+
+example-project/.latex-build/
+example-project/.latex-editor-state.json
+example-project/outputs/
+example-project/*.aux
+example-project/*.log
+example-project/*.out
+example-project/*.pdf

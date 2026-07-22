@@ -1,0 +1,29 @@
+{
+  "name": "local-latex-editor",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "start": "node server.mjs",
+    "test:e2e": "node tests/e2e.mjs"
+  },
+  "dependencies": {
+    "@codemirror/lang-json": "^6.0.2",
+    "@codemirror/lang-markdown": "^6.3.4",
+    "@codemirror/language": "^6.11.3",
+    "@codemirror/legacy-modes": "^6.5.1",
+    "@codemirror/search": "^6.7.1",
+    "@uiw/react-codemirror": "^4.25.2",
+    "express": "^5.1.0",
+    "lucide-react": "^0.525.0",
+    "pdfjs-dist": "^5.4.54",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.6.0",
+    "playwright": "^1.61.1",
+    "vite": "^7.0.4"
+  }
+}
